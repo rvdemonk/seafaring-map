@@ -1,0 +1,457 @@
+{
+  "metric": "S = P * 2^(-T/T_half) * 2^(-Xmax/X_half), per-edge best month, widest path <=8 hops",
+  "connectivity": "connectivity_synoptic.npz",
+  "corridor_distance_km": 2059,
+  "matched_band_pairs": 58736,
+  "sensitivity_grid": {
+    "Tinf_Xinf": {
+      "outbound_bottleneck": 0.40625,
+      "outbound_percentile": 75.5,
+      "return_percentile": 75.5
+    },
+    "Tinf_X50": {
+      "outbound_bottleneck": 0.1520998633324851,
+      "outbound_percentile": 99.5,
+      "return_percentile": 92.0
+    },
+    "Tinf_X25": {
+      "outbound_bottleneck": 0.062017260610559836,
+      "outbound_percentile": 97.7,
+      "return_percentile": 77.7
+    },
+    "Tinf_X10": {
+      "outbound_bottleneck": 0.007998133999554376,
+      "outbound_percentile": 91.1,
+      "return_percentile": 85.2
+    },
+    "T40_Xinf": {
+      "outbound_bottleneck": 0.3756878046018336,
+      "outbound_percentile": 89.9,
+      "return_percentile": 80.3
+    },
+    "T40_X50": {
+      "outbound_bottleneck": 0.14053761852503519,
+      "outbound_percentile": 99.6,
+      "return_percentile": 70.8
+    },
+    "T40_X25": {
+      "outbound_bottleneck": 0.058397503319435155,
+      "outbound_percentile": 99.6,
+      "return_percentile": 70.0
+    },
+    "T40_X10": {
+      "outbound_bottleneck": 0.007366163664782592,
+      "outbound_percentile": 90.6,
+      "return_percentile": 85.2
+    },
+    "T20_Xinf": {
+      "outbound_bottleneck": 0.3613217959079565,
+      "outbound_percentile": 91.3,
+      "return_percentile": 70.6
+    },
+    "T20_X50": {
+      "outbound_bottleneck": 0.1298543061640607,
+      "outbound_percentile": 99.6,
+      "return_percentile": 70.3
+    },
+    "T20_X25": {
+      "outbound_bottleneck": 0.055199557067992455,
+      "outbound_percentile": 99.7,
+      "return_percentile": 66.0
+    },
+    "T20_X10": {
+      "outbound_bottleneck": 0.006784128290347032,
+      "outbound_percentile": 90.5,
+      "return_percentile": 83.5
+    },
+    "T10_Xinf": {
+      "outbound_bottleneck": 0.33421680690726646,
+      "outbound_percentile": 98.9,
+      "return_percentile": 32.9
+    },
+    "T10_X50": {
+      "outbound_bottleneck": 0.11086230099030102,
+      "outbound_percentile": 99.5,
+      "return_percentile": 70.1
+    },
+    "T10_X25": {
+      "outbound_bottleneck": 0.04931944929512354,
+      "outbound_percentile": 99.7,
+      "return_percentile": 65.2
+    },
+    "T10_X10": {
+      "outbound_bottleneck": 0.005754391794692518,
+      "outbound_percentile": 90.3,
+      "return_percentile": 82.7
+    }
+  },
+  "headline": {
+    "T_half_days": 20.0,
+    "X_half_km": 25.0,
+    "outbound": {
+      "score": 0.055199557067992455,
+      "n_legs": 8,
+      "legs": [
+        {
+          "from": [
+            48.85,
+            30.13
+          ],
+          "to": [
+            51.14,
+            28.41
+          ],
+          "month": "Dec",
+          "P": 0.391,
+          "T_days": 1.6,
+          "Xmax_km": 47.3,
+          "S": 0.0995
+        },
+        {
+          "from": [
+            51.14,
+            28.41
+          ],
+          "to": [
+            54.77,
+            24.84
+          ],
+          "month": "Feb",
+          "P": 0.578,
+          "T_days": 3.2,
+          "Xmax_km": 80.7,
+          "S": 0.0552
+        },
+        {
+          "from": [
+            54.77,
+            24.84
+          ],
+          "to": [
+            56.93,
+            26.94
+          ],
+          "month": "Mar",
+          "P": 0.359,
+          "T_days": 2.5,
+          "Xmax_km": 34.7,
+          "S": 0.1259
+        },
+        {
+          "from": [
+            56.93,
+            26.94
+          ],
+          "to": [
+            56.55,
+            24.58
+          ],
+          "month": "Nov",
+          "P": 0.297,
+          "T_days": 9.9,
+          "Xmax_km": 36.3,
+          "S": 0.077
+        },
+        {
+          "from": [
+            56.55,
+            24.58
+          ],
+          "to": [
+            57.45,
+            25.77
+          ],
+          "month": "Jun",
+          "P": 0.469,
+          "T_days": 3.4,
+          "Xmax_km": 68.6,
+          "S": 0.0623
+        },
+        {
+          "from": [
+            57.45,
+            25.77
+          ],
+          "to": [
+            58.92,
+            25.52
+          ],
+          "month": "Jan",
+          "P": 0.359,
+          "T_days": 1.9,
+          "Xmax_km": 23.8,
+          "S": 0.1739
+        },
+        {
+          "from": [
+            58.92,
+            25.52
+          ],
+          "to": [
+            61.18,
+            25.16
+          ],
+          "month": "Apr",
+          "P": 0.141,
+          "T_days": 1.5,
+          "Xmax_km": 30.7,
+          "S": 0.057
+        },
+        {
+          "from": [
+            61.18,
+            25.16
+          ],
+          "to": [
+            66.7,
+            24.96
+          ],
+          "month": "Apr",
+          "P": 0.297,
+          "T_days": 3.5,
+          "Xmax_km": 51.7,
+          "S": 0.0628
+        }
+      ]
+    },
+    "return": {
+      "score": 0.03382419549907894,
+      "n_legs": 8,
+      "legs": [
+        {
+          "from": [
+            66.23,
+            25.46
+          ],
+          "to": [
+            62.01,
+            25.1
+          ],
+          "month": "Jan",
+          "P": 0.094,
+          "T_days": 4.8,
+          "Xmax_km": 30.8,
+          "S": 0.0338
+        },
+        {
+          "from": [
+            62.01,
+            25.1
+          ],
+          "to": [
+            56.36,
+            25.1
+          ],
+          "month": "Aug",
+          "P": 0.625,
+          "T_days": 5.6,
+          "Xmax_km": 76.4,
+          "S": 0.062
+        },
+        {
+          "from": [
+            56.36,
+            25.1
+          ],
+          "to": [
+            56.93,
+            26.94
+          ],
+          "month": "May",
+          "P": 0.125,
+          "T_days": 6.1,
+          "Xmax_km": 34.9,
+          "S": 0.0384
+        },
+        {
+          "from": [
+            56.93,
+            26.94
+          ],
+          "to": [
+            53.38,
+            24.11
+          ],
+          "month": "Feb",
+          "P": 0.359,
+          "T_days": 9.6,
+          "Xmax_km": 43.9,
+          "S": 0.0762
+        },
+        {
+          "from": [
+            53.38,
+            24.11
+          ],
+          "to": [
+            53.07,
+            27.1
+          ],
+          "month": "Dec",
+          "P": 0.578,
+          "T_days": 9.1,
+          "Xmax_km": 89.0,
+          "S": 0.0357
+        },
+        {
+          "from": [
+            53.07,
+            27.1
+          ],
+          "to": [
+            51.51,
+            27.88
+          ],
+          "month": "Jul",
+          "P": 0.172,
+          "T_days": 6.5,
+          "Xmax_km": 37.9,
+          "S": 0.048
+        },
+        {
+          "from": [
+            51.51,
+            27.88
+          ],
+          "to": [
+            50.13,
+            30.11
+          ],
+          "month": "Oct",
+          "P": 0.125,
+          "T_days": 4.1,
+          "Xmax_km": 28.3,
+          "S": 0.0494
+        },
+        {
+          "from": [
+            50.13,
+            30.11
+          ],
+          "to": [
+            48.18,
+            29.88
+          ],
+          "month": "Dec",
+          "P": 0.125,
+          "T_days": 4.9,
+          "Xmax_km": 24.8,
+          "S": 0.053
+        }
+      ]
+    },
+    "outbound_percentile": 99.7,
+    "outrankers_in_band": [
+      {
+        "from": [
+          54.2,
+          26.71
+        ],
+        "to": [
+          70.13,
+          23.78
+        ],
+        "score": 0.0741
+      },
+      {
+        "from": [
+          51.36,
+          28.02
+        ],
+        "to": [
+          67.28,
+          24.51
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          70.13,
+          23.78
+        ],
+        "to": [
+          53.59,
+          26.79
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          70.13,
+          23.78
+        ],
+        "to": [
+          53.89,
+          26.72
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          70.13,
+          23.78
+        ],
+        "to": [
+          53.36,
+          26.82
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          51.51,
+          27.88
+        ],
+        "to": [
+          67.3,
+          24.33
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          53.59,
+          26.79
+        ],
+        "to": [
+          70.13,
+          23.78
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          69.78,
+          23.78
+        ],
+        "to": [
+          53.36,
+          26.82
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          51.36,
+          28.02
+        ],
+        "to": [
+          67.31,
+          24.42
+        ],
+        "score": 0.0632
+      },
+      {
+        "from": [
+          53.59,
+          26.79
+        ],
+        "to": [
+          69.78,
+          23.78
+        ],
+        "score": 0.0632
+      }
+    ]
+  }
+}

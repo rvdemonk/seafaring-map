@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "bd850ee4bccd6852",
+    "type": "split",
+    "children": [
+      {
+        "id": "ac3cdd963eca2b45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "85321100442fcf3c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "LIBRARY_RUN.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LIBRARY_RUN"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9dd38218d82109be",
+    "type": "split",
+    "children": [
+      {
+        "id": "a20db7e845202ed3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9d7d5e25530ea4c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4132ff23ad440b4c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ee5d81ee8dfbc1d7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "66896f55ccee58dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "9a518c1123c600f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8225bfcf5f4aab87",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "LIBRARY_RUN.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for LIBRARY_RUN"
+            }
+          },
+          {
+            "id": "4f620c08175dd889",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "LIBRARY_RUN.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from LIBRARY_RUN"
+            }
+          },
+          {
+            "id": "590beef783238e64",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3418df55d5acd59b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0706ac0d196f0090",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "LIBRARY_RUN.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of LIBRARY_RUN"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "85321100442fcf3c",
+  "lastOpenFiles": [
+    "HUNT_BRIEF.md",
+    "LIBRARY_RUN.md",
+    "datehunt/QALAAT_V1_SWEEP.md",
+    "REFEREE_v3_round4.md",
+    "REVISION4_NOTES.md",
+    "datehunt/RADIOCARBON_ISSUES_SWEEP.md",
+    "datehunt/INDIA_MAKRAN_SWEEP.md",
+    "datehunt/GULF_SWEEP.md",
+    "datehunt",
+    "SEQ_MEASUREMENTS.md",
+    "PREREQ_3CDE.md",
+    "DATA_HUNT.md",
+    "workorders/prereg-v3-seal-and-run/manifest.md",
+    "workorders/prereg-v3-seal-and-run/spec.md",
+    "workorders/prereg-v3-seal-and-run",
+    "REFEREE_v3_round3.md",
+    "ARTICULATIONS.md",
+    "journal/notes.md",
+    "REFEREE_v3_round2.md",
+    "TIER2_RESCUE.md",
+    "workorders/prereg-v3-road/manifest.md.tmp.52808.25c3eadd7dbd",
+    "REFEREE_v3_round1.md",
+    "PREREGISTRATION_v3.md",
+    "workorders/INDEX.md",
+    "workorders/prereg-v3-road/manifest.md",
+    "workorders/prereg-v3-road/spec.md",
+    "workorders/prereg-v3-road",
+    "workorders/_meta/spec.md",
+    "workorders/_meta",
+    "workorders",
+    "POWER_STUDY_v3.md",
+    "journal/2026-08-09-postponement-and-the-v3-decision.md",
+    "journal"
+  ]
+}

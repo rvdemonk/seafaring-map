@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seafaring Atlas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="controls">
+    <h1>Seafaring Atlas</h1>
+    <div class="ctl seg-ctl" id="mode-ctl" role="group" aria-label="Vessel mode">
+      <button data-v="synoptic">Synoptic</button><button data-v="sail" class="on">Sail</button><button data-v="drift">Drift</button>
+    </div>
+    <div class="ctl seg-ctl" id="metric-ctl" role="group" aria-label="Metric">
+      <button data-v="S" class="on">Risk S</button><button data-v="P">Raw P</button>
+    </div>
+    <div class="ctl month-ctl">
+      <input type="range" id="month" min="0" max="12" value="0" step="1">
+      <span id="month-label">Best</span>
+    </div>
+    <div class="ctl halves" id="halves">
+      <label>T&frac12;<input type="number" id="thalf" value="20" min="1" step="5"> d</label>
+      <label>X&frac12;<input type="number" id="xhalf" value="25" min="1" step="5"> km</label>
+    </div>
+    <button id="clear" class="clear-btn" hidden>Clear</button>
+  </header>
+  <main>
+    <div class="map-wrap">
+      <canvas id="map"></canvas>
+      <div id="tooltip" class="tooltip" hidden></div>
+      <div class="legend">
+        <span class="legend-title" id="legend-title">score</span>
+        <canvas id="legend-ramp" width="120" height="8"></canvas>
+        <span class="legend-ends"><span id="legend-lo"></span><span id="legend-hi"></span></span>
+      </div>
+    </div>
+    <aside class="panel">
+      <div id="hint">
+        <p><strong>Flow map</strong> — strongest edges, per-edge best month
+        unless a month is set.</p>
+        <p>Click a coastal segment to see its <strong>reachability plume</strong>
+        (widest-path score, &le;8 hops). Click a second segment for the
+        <strong>route</strong> and its leg table.</p>
+      </div>
+      <div id="route" hidden>
+        <h2 id="route-title"></h2>
+        <table id="legs">
+          <thead><tr><th>leg</th><th>mo</th><th>P</th><th>T d</th><th>X km</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </aside>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

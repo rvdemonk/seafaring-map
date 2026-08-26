@@ -1,0 +1,1040 @@
+{
+  "A_daily_anchor": [
+    {
+      "year": 2000,
+      "month": 1,
+      "p": 0.016319444444444445,
+      "n_success": 188,
+      "median_transit": 42.75,
+      "p95_lat": 27.170428775769707
+    },
+    {
+      "year": 2000,
+      "month": 2,
+      "p": 0.014756944444444444,
+      "n_success": 170,
+      "median_transit": 50.375,
+      "p95_lat": 27.172432209745423
+    },
+    {
+      "year": 2000,
+      "month": 3,
+      "p": 0.004079861111111111,
+      "n_success": 47,
+      "median_transit": 50.375,
+      "p95_lat": 27.16176763945859
+    },
+    {
+      "year": 2000,
+      "month": 4,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.911800965491395
+    },
+    {
+      "year": 2000,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.962868959462476
+    },
+    {
+      "year": 2000,
+      "month": 6,
+      "p": 0.01328125,
+      "n_success": 153,
+      "median_transit": 53.125,
+      "p95_lat": 27.143594705168567
+    },
+    {
+      "year": 2000,
+      "month": 7,
+      "p": 0.017013888888888887,
+      "n_success": 196,
+      "median_transit": 23.25,
+      "p95_lat": 27.154213464461446
+    },
+    {
+      "year": 2000,
+      "month": 8,
+      "p": 0.016666666666666666,
+      "n_success": 192,
+      "median_transit": 12.625,
+      "p95_lat": 27.14917307012903
+    },
+    {
+      "year": 2000,
+      "month": 9,
+      "p": 0.012673611111111111,
+      "n_success": 146,
+      "median_transit": 53.875,
+      "p95_lat": 27.127949363697468
+    },
+    {
+      "year": 2000,
+      "month": 10,
+      "p": 0.013715277777777778,
+      "n_success": 158,
+      "median_transit": 54.125,
+      "p95_lat": 27.161086824915834
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "p": 0.014583333333333334,
+      "n_success": 168,
+      "median_transit": 29.25,
+      "p95_lat": 27.15242268826573
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "p": 0.018489583333333334,
+      "n_success": 213,
+      "median_transit": 22.0,
+      "p95_lat": 27.1856664459065
+    },
+    {
+      "year": 2001,
+      "month": 1,
+      "p": 0.0010416666666666667,
+      "n_success": 12,
+      "median_transit": 47.3125,
+      "p95_lat": 27.12296721586902
+    },
+    {
+      "year": 2001,
+      "month": 2,
+      "p": 0.009288194444444444,
+      "n_success": 107,
+      "median_transit": 57.125,
+      "p95_lat": 27.126910177339372
+    },
+    {
+      "year": 2001,
+      "month": 3,
+      "p": 0.008246527777777778,
+      "n_success": 95,
+      "median_transit": 49.5,
+      "p95_lat": 27.159811531779443
+    },
+    {
+      "year": 2001,
+      "month": 4,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.020724608191156
+    },
+    {
+      "year": 2001,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.962374248703345
+    },
+    {
+      "year": 2001,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.090554905883405
+    },
+    {
+      "year": 2001,
+      "month": 7,
+      "p": 0.013628472222222222,
+      "n_success": 157,
+      "median_transit": 35.375,
+      "p95_lat": 27.123899688538696
+    },
+    {
+      "year": 2001,
+      "month": 8,
+      "p": 0.019618055555555555,
+      "n_success": 226,
+      "median_transit": 7.625,
+      "p95_lat": 27.232214174991945
+    },
+    {
+      "year": 2001,
+      "month": 9,
+      "p": 0.013020833333333334,
+      "n_success": 150,
+      "median_transit": 47.5625,
+      "p95_lat": 27.100498001041895
+    },
+    {
+      "year": 2001,
+      "month": 10,
+      "p": 0.005642361111111111,
+      "n_success": 65,
+      "median_transit": 51.75,
+      "p95_lat": 27.123454316894385
+    },
+    {
+      "year": 2001,
+      "month": 11,
+      "p": 0.015104166666666667,
+      "n_success": 174,
+      "median_transit": 37.125,
+      "p95_lat": 27.14895556005044
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "p": 0.016059027777777776,
+      "n_success": 185,
+      "median_transit": 17.5,
+      "p95_lat": 27.167463337210993
+    },
+    {
+      "year": 2002,
+      "month": 1,
+      "p": 0.017795138888888888,
+      "n_success": 205,
+      "median_transit": 41.25,
+      "p95_lat": 27.210721965792533
+    },
+    {
+      "year": 2002,
+      "month": 2,
+      "p": 0.017534722222222222,
+      "n_success": 202,
+      "median_transit": 37.5,
+      "p95_lat": 27.17234762250227
+    },
+    {
+      "year": 2002,
+      "month": 3,
+      "p": 0.016319444444444445,
+      "n_success": 188,
+      "median_transit": 19.5625,
+      "p95_lat": 27.173746099897397
+    },
+    {
+      "year": 2002,
+      "month": 4,
+      "p": 0.012586805555555556,
+      "n_success": 145,
+      "median_transit": 39.875,
+      "p95_lat": 27.148168139318173
+    },
+    {
+      "year": 2002,
+      "month": 5,
+      "p": 0.004079861111111111,
+      "n_success": 47,
+      "median_transit": 57.375,
+      "p95_lat": 27.05261326608718
+    },
+    {
+      "year": 2002,
+      "month": 6,
+      "p": 0.00017361111111111112,
+      "n_success": 2,
+      "median_transit": 59.25,
+      "p95_lat": 26.995938547898465
+    },
+    {
+      "year": 2002,
+      "month": 7,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.08558801894969
+    },
+    {
+      "year": 2002,
+      "month": 8,
+      "p": 0.001736111111111111,
+      "n_success": 20,
+      "median_transit": 51.25,
+      "p95_lat": 27.15174202765314
+    },
+    {
+      "year": 2002,
+      "month": 9,
+      "p": 0.009461805555555555,
+      "n_success": 109,
+      "median_transit": 56.625,
+      "p95_lat": 27.138088389386375
+    },
+    {
+      "year": 2002,
+      "month": 10,
+      "p": 0.009461805555555555,
+      "n_success": 109,
+      "median_transit": 42.0,
+      "p95_lat": 27.161878144444234
+    },
+    {
+      "year": 2002,
+      "month": 11,
+      "p": 0.017534722222222222,
+      "n_success": 202,
+      "median_transit": 38.125,
+      "p95_lat": 27.15736164797193
+    },
+    {
+      "year": 2002,
+      "month": 12,
+      "p": 0.0171875,
+      "n_success": 198,
+      "median_transit": 8.8125,
+      "p95_lat": 27.166434497011746
+    },
+    {
+      "year": 2003,
+      "month": 1,
+      "p": 0.018315972222222223,
+      "n_success": 211,
+      "median_transit": 32.75,
+      "p95_lat": 27.177465215628594
+    },
+    {
+      "year": 2003,
+      "month": 2,
+      "p": 0.017100694444444446,
+      "n_success": 197,
+      "median_transit": 30.25,
+      "p95_lat": 27.171585275049665
+    },
+    {
+      "year": 2003,
+      "month": 3,
+      "p": 0.016059027777777776,
+      "n_success": 185,
+      "median_transit": 17.25,
+      "p95_lat": 27.195505440992214
+    },
+    {
+      "year": 2003,
+      "month": 4,
+      "p": 0.013802083333333333,
+      "n_success": 159,
+      "median_transit": 20.0,
+      "p95_lat": 27.169104546879403
+    },
+    {
+      "year": 2003,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.879313453732028
+    },
+    {
+      "year": 2003,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.04679607953905
+    },
+    {
+      "year": 2003,
+      "month": 7,
+      "p": 0.013715277777777778,
+      "n_success": 158,
+      "median_transit": 38.625,
+      "p95_lat": 27.142653598043673
+    },
+    {
+      "year": 2003,
+      "month": 8,
+      "p": 0.014322916666666666,
+      "n_success": 165,
+      "median_transit": 20.0,
+      "p95_lat": 27.153986330507625
+    },
+    {
+      "year": 2003,
+      "month": 9,
+      "p": 0.010677083333333334,
+      "n_success": 123,
+      "median_transit": 58.25,
+      "p95_lat": 27.148084918846777
+    },
+    {
+      "year": 2003,
+      "month": 10,
+      "p": 0.015538194444444445,
+      "n_success": 179,
+      "median_transit": 38.5,
+      "p95_lat": 27.153431075125177
+    },
+    {
+      "year": 2003,
+      "month": 11,
+      "p": 0.014149305555555556,
+      "n_success": 163,
+      "median_transit": 44.0,
+      "p95_lat": 27.176615659303586
+    },
+    {
+      "year": 2003,
+      "month": 12,
+      "p": 0.016666666666666666,
+      "n_success": 192,
+      "median_transit": 16.0,
+      "p95_lat": 27.164837757075052
+    },
+    {
+      "year": 2004,
+      "month": 1,
+      "p": 0.017013888888888887,
+      "n_success": 196,
+      "median_transit": 11.125,
+      "p95_lat": 27.160955565692017
+    },
+    {
+      "year": 2004,
+      "month": 2,
+      "p": 0.017274305555555557,
+      "n_success": 199,
+      "median_transit": 17.875,
+      "p95_lat": 27.187369910090656
+    },
+    {
+      "year": 2004,
+      "month": 3,
+      "p": 0.006423611111111111,
+      "n_success": 74,
+      "median_transit": 51.75,
+      "p95_lat": 27.130465780050077
+    },
+    {
+      "year": 2004,
+      "month": 4,
+      "p": 0.00026041666666666666,
+      "n_success": 3,
+      "median_transit": 56.75,
+      "p95_lat": 27.01097619500079
+    },
+    {
+      "year": 2004,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.923230300240107
+    },
+    {
+      "year": 2004,
+      "month": 6,
+      "p": 0.00043402777777777775,
+      "n_success": 5,
+      "median_transit": 58.875,
+      "p95_lat": 27.14105430897307
+    },
+    {
+      "year": 2004,
+      "month": 7,
+      "p": 0.0030381944444444445,
+      "n_success": 35,
+      "median_transit": 58.0,
+      "p95_lat": 27.161739849031544
+    },
+    {
+      "year": 2004,
+      "month": 8,
+      "p": 0.015711805555555555,
+      "n_success": 181,
+      "median_transit": 48.875,
+      "p95_lat": 27.146036077909308
+    },
+    {
+      "year": 2004,
+      "month": 9,
+      "p": 0.017361111111111112,
+      "n_success": 200,
+      "median_transit": 39.0,
+      "p95_lat": 27.156879788896287
+    },
+    {
+      "year": 2004,
+      "month": 10,
+      "p": 0.01623263888888889,
+      "n_success": 187,
+      "median_transit": 36.125,
+      "p95_lat": 27.155684271184363
+    },
+    {
+      "year": 2004,
+      "month": 11,
+      "p": 0.01640625,
+      "n_success": 189,
+      "median_transit": 37.25,
+      "p95_lat": 27.174204068777293
+    },
+    {
+      "year": 2004,
+      "month": 12,
+      "p": 0.01597222222222222,
+      "n_success": 184,
+      "median_transit": 46.875,
+      "p95_lat": 27.16286816120366
+    }
+  ],
+  "B_daily_noanchor": [
+    {
+      "year": 2000,
+      "month": 1,
+      "p": 0.00043402777777777775,
+      "n_success": 5,
+      "median_transit": 54.625,
+      "p95_lat": 26.96480024501676
+    },
+    {
+      "year": 2000,
+      "month": 2,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.970754932845217
+    },
+    {
+      "year": 2000,
+      "month": 3,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.999915970678554
+    },
+    {
+      "year": 2000,
+      "month": 4,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.943502745148535
+    },
+    {
+      "year": 2000,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.969461413487682
+    },
+    {
+      "year": 2000,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.898097799457513
+    },
+    {
+      "year": 2000,
+      "month": 7,
+      "p": 0.013541666666666667,
+      "n_success": 156,
+      "median_transit": 23.875,
+      "p95_lat": 27.124494747528168
+    },
+    {
+      "year": 2000,
+      "month": 8,
+      "p": 0.014756944444444444,
+      "n_success": 170,
+      "median_transit": 12.75,
+      "p95_lat": 27.1404536407396
+    },
+    {
+      "year": 2000,
+      "month": 9,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.042757716442473
+    },
+    {
+      "year": 2000,
+      "month": 10,
+      "p": 0.00034722222222222224,
+      "n_success": 4,
+      "median_transit": 25.125,
+      "p95_lat": 27.00378888316603
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "p": 0.0030381944444444445,
+      "n_success": 35,
+      "median_transit": 30.125,
+      "p95_lat": 27.048062319578026
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "p": 0.001388888888888889,
+      "n_success": 16,
+      "median_transit": 32.875,
+      "p95_lat": 26.976198955978663
+    },
+    {
+      "year": 2001,
+      "month": 1,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.897521749366756
+    },
+    {
+      "year": 2001,
+      "month": 2,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.927778275306675
+    },
+    {
+      "year": 2001,
+      "month": 3,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.90294694390887
+    },
+    {
+      "year": 2001,
+      "month": 4,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.9731639311876
+    },
+    {
+      "year": 2001,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.972952645416825
+    },
+    {
+      "year": 2001,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.98257044916894
+    },
+    {
+      "year": 2001,
+      "month": 7,
+      "p": 8.680555555555556e-05,
+      "n_success": 1,
+      "median_transit": 30.5,
+      "p95_lat": 27.063986453703404
+    },
+    {
+      "year": 2001,
+      "month": 8,
+      "p": 0.0203125,
+      "n_success": 234,
+      "median_transit": 7.75,
+      "p95_lat": 27.178631715029347
+    },
+    {
+      "year": 2001,
+      "month": 9,
+      "p": 0.00017361111111111112,
+      "n_success": 2,
+      "median_transit": 21.6875,
+      "p95_lat": 27.06364057037003
+    },
+    {
+      "year": 2001,
+      "month": 10,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.925478098019124
+    },
+    {
+      "year": 2001,
+      "month": 11,
+      "p": 0.00017361111111111112,
+      "n_success": 2,
+      "median_transit": 34.0,
+      "p95_lat": 26.842203769289906
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "p": 0.006597222222222222,
+      "n_success": 76,
+      "median_transit": 17.875,
+      "p95_lat": 27.13425104533316
+    },
+    {
+      "year": 2002,
+      "month": 1,
+      "p": 0.0009548611111111111,
+      "n_success": 11,
+      "median_transit": 53.25,
+      "p95_lat": 27.123123142705065
+    },
+    {
+      "year": 2002,
+      "month": 2,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.96539998516654
+    },
+    {
+      "year": 2002,
+      "month": 3,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.87050797040687
+    },
+    {
+      "year": 2002,
+      "month": 4,
+      "p": 8.680555555555556e-05,
+      "n_success": 1,
+      "median_transit": 41.5,
+      "p95_lat": 26.965232457839875
+    },
+    {
+      "year": 2002,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.992526978917937
+    },
+    {
+      "year": 2002,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.961644603428503
+    },
+    {
+      "year": 2002,
+      "month": 7,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.972091552971715
+    },
+    {
+      "year": 2002,
+      "month": 8,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.021904767458395
+    },
+    {
+      "year": 2002,
+      "month": 9,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.05236775164174
+    },
+    {
+      "year": 2002,
+      "month": 10,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.99162263949751
+    },
+    {
+      "year": 2002,
+      "month": 11,
+      "p": 0.00026041666666666666,
+      "n_success": 3,
+      "median_transit": 38.625,
+      "p95_lat": 26.893068764419464
+    },
+    {
+      "year": 2002,
+      "month": 12,
+      "p": 0.01310763888888889,
+      "n_success": 151,
+      "median_transit": 9.0,
+      "p95_lat": 26.900154903442715
+    },
+    {
+      "year": 2003,
+      "month": 1,
+      "p": 0.0014756944444444444,
+      "n_success": 17,
+      "median_transit": 33.375,
+      "p95_lat": 26.896482557832613
+    },
+    {
+      "year": 2003,
+      "month": 2,
+      "p": 0.0019965277777777776,
+      "n_success": 23,
+      "median_transit": 31.5,
+      "p95_lat": 26.967105335906705
+    },
+    {
+      "year": 2003,
+      "month": 3,
+      "p": 0.0009548611111111111,
+      "n_success": 11,
+      "median_transit": 23.5,
+      "p95_lat": 26.922860083249393
+    },
+    {
+      "year": 2003,
+      "month": 4,
+      "p": 0.00034722222222222224,
+      "n_success": 4,
+      "median_transit": 22.3125,
+      "p95_lat": 26.982965323714
+    },
+    {
+      "year": 2003,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.855588671236884
+    },
+    {
+      "year": 2003,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.948975543938168
+    },
+    {
+      "year": 2003,
+      "month": 7,
+      "p": 0.0015625,
+      "n_success": 18,
+      "median_transit": 38.8125,
+      "p95_lat": 27.048573700886596
+    },
+    {
+      "year": 2003,
+      "month": 8,
+      "p": 0.009895833333333333,
+      "n_success": 114,
+      "median_transit": 12.875,
+      "p95_lat": 27.125159942983302
+    },
+    {
+      "year": 2003,
+      "month": 9,
+      "p": 0.00017361111111111112,
+      "n_success": 2,
+      "median_transit": 50.75,
+      "p95_lat": 27.0265160388271
+    },
+    {
+      "year": 2003,
+      "month": 10,
+      "p": 0.0020833333333333333,
+      "n_success": 24,
+      "median_transit": 40.9375,
+      "p95_lat": 27.016155058846323
+    },
+    {
+      "year": 2003,
+      "month": 11,
+      "p": 8.680555555555556e-05,
+      "n_success": 1,
+      "median_transit": 10.875,
+      "p95_lat": 26.94205149056405
+    },
+    {
+      "year": 2003,
+      "month": 12,
+      "p": 0.011805555555555555,
+      "n_success": 136,
+      "median_transit": 16.75,
+      "p95_lat": 27.084725370599504
+    },
+    {
+      "year": 2004,
+      "month": 1,
+      "p": 0.008333333333333333,
+      "n_success": 96,
+      "median_transit": 11.125,
+      "p95_lat": 27.13061660760338
+    },
+    {
+      "year": 2004,
+      "month": 2,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.959664593725105
+    },
+    {
+      "year": 2004,
+      "month": 3,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.964566330840714
+    },
+    {
+      "year": 2004,
+      "month": 4,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 27.01368845917519
+    },
+    {
+      "year": 2004,
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.97349638423771
+    },
+    {
+      "year": 2004,
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.961248108461035
+    },
+    {
+      "year": 2004,
+      "month": 7,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.99290178680689
+    },
+    {
+      "year": 2004,
+      "month": 8,
+      "p": 0.0009548611111111111,
+      "n_success": 11,
+      "median_transit": 39.75,
+      "p95_lat": 27.06134918669474
+    },
+    {
+      "year": 2004,
+      "month": 9,
+      "p": 0.0035590277777777777,
+      "n_success": 41,
+      "median_transit": 40.125,
+      "p95_lat": 27.122562279998025
+    },
+    {
+      "year": 2004,
+      "month": 10,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.910235302764956
+    },
+    {
+      "year": 2004,
+      "month": 11,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.927495439155134
+    },
+    {
+      "year": 2004,
+      "month": 12,
+      "p": 0.0,
+      "n_success": 0,
+      "median_transit": null,
+      "p95_lat": 26.92844957837632
+    }
+  ],
+  "C_clim_anchor": [
+    {
+      "month": 1,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.761601873897632
+    },
+    {
+      "month": 2,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.8520395685992
+    },
+    {
+      "month": 3,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.860046485651278
+    },
+    {
+      "month": 4,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.85465161083594
+    },
+    {
+      "month": 5,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.87056277048581
+    },
+    {
+      "month": 6,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.904741180582292
+    },
+    {
+      "month": 7,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.91178128171953
+    },
+    {
+      "month": 8,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.837292201926267
+    },
+    {
+      "month": 9,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.861473357719785
+    },
+    {
+      "month": 10,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.83735702496494
+    },
+    {
+      "month": 11,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.779498881921025
+    },
+    {
+      "month": 12,
+      "p": 0.0,
+      "n_success": 0,
+      "p95_lat": 26.578900346951276
+    }
+  ]
+}

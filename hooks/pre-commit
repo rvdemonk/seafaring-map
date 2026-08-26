@@ -1,0 +1,75 @@
+#!/bin/sh
+# Pre-commit hook closing referee round-3 H10's two disciplinary residuals
+# (docs/REFEREE_v3_round3.md). Installed via: git config core.hooksPath hooks
+#
+# Check 1 — clause-5 enforcement (PREREGISTRATION_v3.md section 3.3 clause 5):
+#   any commit touching data/sites.json must stage a regenerated
+#   data/event_ledger.json whose sha256_sites matches the STAGED sites.json.
+#
+# Check 2 — clause-6 interim guard (section 3.3 clause 6):
+#   any commit touching data/coordinate_authority.json must stage a re-run
+#   data/coord_pass_equivalence.json whose input hashes match the staged
+#   inputs and which reports identical_at_every_radius true. A non-identical
+#   result blocks the freeze until prerequisite 3(f) lands, so it blocks here.
+#
+# Check 3 — commit granularity (H10 residual 1):
+#   a single commit may not carry the r30 board from below the freeze
+#   trigger (events >= 55 AND weight_capped3 >= 50) to events >= 65 in one
+#   step, because that is the only scheduling choice that can make T2-4
+#   reachable. Split the ingestion: one source per commit (convention,
+#   section 3.3 clause 7).
+
+set -e
+
+staged() { git diff --cached --name-only | grep -qx "$1"; }
+staged_sha() { git show ":$1" | shasum -a 256 | cut -d' ' -f1; }
+
+fail() { echo "pre-commit BLOCK: $1" >&2; exit 1; }
+
+if staged data/sites.json; then
+    staged data/event_ledger.json || \
+        fail "data/sites.json staged without a regenerated data/event_ledger.json (clause 5). Run event_ledger.py and stage the result."
+
+    SITES_SHA=$(staged_sha data/sites.json)
+    LEDGER_SITES_SHA=$(git show :data/event_ledger.json | python3 -c "import json,sys; print(json.load(sys.stdin)['sha256_sites'])")
+    [ "$SITES_SHA" = "$LEDGER_SITES_SHA" ] || \
+        fail "staged event_ledger.json was computed against a different sites.json (ledger sha256_sites=$LEDGER_SITES_SHA, staged sites.json=$SITES_SHA). Re-run event_ledger.py against the staged corpus (clause 5)."
+
+    # Check 3: trigger-crossing jump guard
+    NEW=$(git show :data/event_ledger.json | python3 -c "
+import json,sys
+r=json.load(sys.stdin)['radii']['r30']
+print(r['events'], r['weight_capped3'])")
+    NEW_E=$(echo "$NEW" | cut -d' ' -f1)
+    NEW_W=$(echo "$NEW" | cut -d' ' -f2)
+    if git cat-file -e HEAD:data/event_ledger.json 2>/dev/null; then
+        OLD=$(git show HEAD:data/event_ledger.json | python3 -c "
+import json,sys
+r=json.load(sys.stdin)['radii']['r30']
+print(r['events'], r['weight_capped3'])")
+        OLD_E=$(echo "$OLD" | cut -d' ' -f1)
+        OLD_W=$(echo "$OLD" | cut -d' ' -f2)
+        if [ "$OLD_E" -lt 55 ] || [ "$OLD_W" -lt 50 ]; then
+            if [ "$NEW_E" -ge 65 ]; then
+                fail "this commit would carry the r30 board from ${OLD_E}/${OLD_W} (below the freeze trigger) to ${NEW_E}/${NEW_W} with events >= 65 in a single step, making T2-4 reachable by a batching choice (H10). Split the ingestion: one source per commit."
+            fi
+        fi
+    fi
+fi
+
+if staged data/coordinate_authority.json; then
+    staged data/coord_pass_equivalence.json || \
+        fail "data/coordinate_authority.json staged without a re-run data/coord_pass_equivalence.json (clause 6 interim guard). Run coord_pass_equivalence.py and stage the result."
+
+    EQ=$(git show :data/coord_pass_equivalence.json)
+    AUTH_SHA=$(staged_sha data/coordinate_authority.json)
+    EQ_AUTH_SHA=$(echo "$EQ" | python3 -c "import json,sys; print(json.load(sys.stdin)['sha256_coordinate_authority'])")
+    [ "$AUTH_SHA" = "$EQ_AUTH_SHA" ] || \
+        fail "staged coord_pass_equivalence.json was computed against a different coordinate_authority.json. Re-run coord_pass_equivalence.py (clause 6)."
+
+    IDENT=$(echo "$EQ" | python3 -c "import json,sys; print(json.load(sys.stdin)['identical_at_every_radius'])")
+    [ "$IDENT" = "True" ] || \
+        fail "coord_pass_equivalence reports a NON-IDENTICAL ledger between ingested and adopted coordinates. Clause 6: this blocks the freeze until prerequisite 3(f) lands; resolve before committing."
+fi
+
+exit 0

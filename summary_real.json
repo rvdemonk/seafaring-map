@@ -1,0 +1,95 @@
+{
+  "n_segments": 499,
+  "wind_leeway": true,
+  "pilot_monthly": {
+    "1": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "2": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "3": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "4": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "5": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "6": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "7": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "8": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "9": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "10": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "11": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    },
+    "12": {
+      "head_to_indus_direct": 0.0,
+      "head_to_indus_3hop": 0.0,
+      "indus_to_head_direct": 0.0,
+      "indus_to_head_3hop": 0.0,
+      "median_transit_out_days": null
+    }
+  },
+  "discrimination": {
+    "pilot_best_3hop": 0.0,
+    "percentile_vs_long_range_background": 0.0,
+    "n_long_range_pairs": 138818
+  }
+}

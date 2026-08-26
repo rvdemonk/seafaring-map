@@ -1,0 +1,22 @@
+{
+  "n_segments": 79,
+  "sensitivity": {
+    "W_to_E_july": 0.0033815789473684212,
+    "W_to_E_january": 0.0,
+    "E_to_W_july": 0.0,
+    "E_to_W_january": 0.012789473684210524
+  },
+  "directionality": {
+    "july_edge_mass_eastward": 1.0,
+    "january_edge_mass_westward": 0.9955959454736109
+  },
+  "discrimination": {
+    "best_W_to_E_direct_p_july": 0.115,
+    "percentile_vs_long_range_background": 99.81992797118848
+  },
+  "multi_hop": {
+    "best_W_to_E_cabotage_p_july": 0.115,
+    "best_E_to_W_cabotage_p_january": 0.33
+  },
+  "median_W_to_E_transit_days_july": 31.65625
+}
